@@ -7,3 +7,7 @@
 
 // Function definitions
 // TODO: implement ex_0289_BytesNeeded
+size_t ex_0289_BytesNeeded(size_t count)
+{
+  return count * sizeof(double);
+}
