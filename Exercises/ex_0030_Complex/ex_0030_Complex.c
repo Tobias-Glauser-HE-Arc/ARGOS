@@ -11,20 +11,32 @@
 Complex ex_0030_InputComplex(void)
 {
   int status = 0;
-  const int nbExpectedValues = 2;
+  const int nbExpectedValues = 3;
 
   Complex complexNumber;
 
   do
   {
+    char closingChar;
     printf("Please enter a complex number (r,i): ");
-    status = scanf(" ( %lf ,%lf )", &complexNumber.real, &complexNumber.imaginary);
-    //--> détecter un closing caractère
+    status = scanf(" ( %lf , %lf %c", &complexNumber.real, &complexNumber.imaginary, &closingChar);
+
+    if (closingChar != ')')
+    {
+      status = 0;
+    }
+
     {
       int c;
       do
       {
         c = getchar();
+
+        if (c != EOF && c != '\n' && c != ' ' && c != '\t')
+        {
+          status = 0;
+        }
+
       } while (c != '\n' && c != EOF);
     }
   } while (status != nbExpectedValues && status != EOF);
