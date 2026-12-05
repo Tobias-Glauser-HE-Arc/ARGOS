@@ -9,5 +9,6 @@
 // Local includes
 
 // Function prototypes
+void ex_0293_ReverseSentences(const char * sentences[], size_t count);
 
 #endif // EX_0293_REVERSESENTENCES_H
