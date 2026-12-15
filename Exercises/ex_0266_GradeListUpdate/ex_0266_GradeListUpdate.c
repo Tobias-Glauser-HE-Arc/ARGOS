@@ -8,7 +8,7 @@
 
 // Function definitions
 // TODO: implement list_create, list_append_front, list_update and ex_0266_GradeListUpdate
-GradeList list_create()
+GradeList list_create(void)
 {
   GradeList list;
   list.ptr_first = NULL;

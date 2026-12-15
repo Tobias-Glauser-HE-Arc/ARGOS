@@ -22,7 +22,7 @@ typedef struct grade_list
 } GradeList;
 
 // Function prototypes
-GradeList list_create();
+GradeList list_create(void);
 bool list_append_front(GradeList *list, int exam_id, double value);
 bool list_update(GradeList *list, int exam_id, double new_value);
 void list_bulk_add(GradeList *list, const int exam_ids[], const double values[], int n);
