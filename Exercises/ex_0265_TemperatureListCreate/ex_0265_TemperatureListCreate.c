@@ -8,7 +8,7 @@
 
 // Function definitions
 // TODO: implement list_create, list_append_front and ex_0265_TemperatureListCreate
-TemperatureList list_create()
+TemperatureList list_create(void)
 {
   TemperatureList list;
   list.ptr_first = NULL;

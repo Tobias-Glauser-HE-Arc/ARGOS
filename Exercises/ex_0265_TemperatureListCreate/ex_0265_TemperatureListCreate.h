@@ -21,7 +21,7 @@ typedef struct temperature_list
 } TemperatureList;
 
 // Function prototypes
-TemperatureList list_create();
+TemperatureList list_create(void);
 bool list_append_front(TemperatureList *list, double celsius);
 TemperatureList ex_0265_TemperatureListCreate(const double values[], int n);
 
